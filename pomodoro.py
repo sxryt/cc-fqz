@@ -150,6 +150,7 @@ class PomodoroTimer:
         self.start_btn.config(text="Pause")
         self._stop_event.clear()
         self.timer_thread = threading.Thread(target=self._countdown, daemon=True)
+        self.timer_thread.start()
 
     def _pause(self):
         self.running = False
